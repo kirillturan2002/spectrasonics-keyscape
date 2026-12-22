@@ -62,3 +62,4 @@ Spend your first week in the browser's Character filter instead of scrolling the
 Spectrasonics and Keyscape are trademarks of Spectrasonics, Inc. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Product behaviour and available patches may change between versions.
 
 <!-- m:199b246df6 -->
+
